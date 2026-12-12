@@ -231,3 +231,6 @@ body .ag-op span,body .ag-tip{color:var(--muted)}
 }
 .prow.feat .pn,.prow.feat .pa,.pnf,.paf{color:#fff}
 .cstrip h3,.ostat-n{color:#fff}
+
+/* Hero visible desde el primer pintado (no depender de la animacion de entrada) */
+.au,.au.d1,.au.d2,.au.d3,.au.d4,.au.d5{animation:none!important;opacity:1!important;transform:none!important}
