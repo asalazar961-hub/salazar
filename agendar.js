@@ -1,7 +1,7 @@
 /* Botón "Agendar cita" fijo + medición de clics de contacto en Google Analytics. */
 (function () {
   var DOCTORALIA = 'https://www.doctoralia.com.mx/perfil/alejandro-salazar-rodriguez';
-  var WHATSAPP = 'https://wa.me/525548687128?text=' + encodeURIComponent('Hola, quiero agendar una consulta con el Dr. Salazar.');
+  var WHATSAPP = 'https://wa.me/525547200608?text=' + encodeURIComponent('Hola, quiero agendar una consulta con el Dr. Salazar.');
   var en = (document.documentElement.lang || '').indexOf('en') === 0;
 
   var t = en ? {
